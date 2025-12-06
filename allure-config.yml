@@ -1,0 +1,28 @@
+---
+# Allure configuration
+plugins:
+  - behaviors
+  - packages
+  - screenshots
+  - junit-xml
+
+categories:
+  - name: Test Defects
+    messageRegex: .*AssertionError.*
+    matchedStatuses:
+      - failed
+  - name: Infrastructure Problems
+    messageRegex: .*RuntimeException.*
+    matchedStatuses:
+      - broken
+  - name: Skipped Tests
+    matchedStatuses:
+      - skipped
+  - name: Passed Tests
+    matchedStatuses:
+      - passed
+
+environment:
+  browser: chrome
+  website: automationexercise.com
+  java.version: 11

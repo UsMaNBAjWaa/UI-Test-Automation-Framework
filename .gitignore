@@ -1,0 +1,23 @@
+# Maven
+
+target/
+
+# IDEA
+
+.idea/
+
+# Eclipse
+
+.classpath
+
+.project
+
+.settings/
+
+bin/
+
+# Allure
+
+allure-results/
+
+
